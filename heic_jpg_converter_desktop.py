@@ -10,7 +10,7 @@ import threading
 from pathlib import Path
 from datetime import datetime
 from PIL import Image
-import pillow_heif  # ← Вместо pyheif для Windows
+import pillow_heif  
 import webbrowser
 
 
